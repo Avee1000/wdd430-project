@@ -5,22 +5,62 @@
   --foreground: #171717;
 }
 
-@theme inline {
+@theme {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
+  /* --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
-}
+  /* Primary Actions */
+  /* --color-brand-primary: #7A9A85; */
+  /* Highlights/Secondary */
+  /* --color-brand-secondary: #C47D63; */
+  /* Backgrounds */
+  /* --color-brand-background: #F9F7F2; */
+  /* --color-brand-surface: #FFFFFF; */
+  /* Text */
+  /* --color-brand-text: #333333; */
 
-@media (prefers-color-scheme: dark) {
+  /* Warm wood for primary actions */
+  --color-brand-primary: #754f29;
+  
+  /* Soft sage for secondary elements */
+  --color-brand-secondary: #8F9E8B;
+  
+  /* Natural warm base for the site */
+  --color-brand-background: #e6dac2;
+  
+  /* Clean contrast for cards */
+  --color-brand-surface: #FFFFFF;
+  
+  /* High contrast text for readability */
+  --color-brand-text: #2D3436;
+
+  --color-header: #8A6A4A;
+
+  --color-green: #7A9A85
+  ;
+  --color-red: #C47D63;
+} 
+
+
+/* @media (prefers-color-scheme: dark) {
   :root {
     --background: #0a0a0a;
     --foreground: #ededed;
   }
+} */
+
+
+* {
+  box-sizing: border-box;
 }
 
 body {
+  box-sizing: border-box;
   background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  /* font-family: Arial, Helvetica, sans-serif; */
+}
+
+strong {
+  color: #754f29
 }
