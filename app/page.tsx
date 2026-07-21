@@ -4,7 +4,7 @@ import { roboto } from "@/app/fonts";
 export default function Home() {
   return (
     <div>
-      <div className="relative h-[80dvh] w-full">
+      <div className="relative h-dvh w-full">
         {/* Background Image Container */}
         <div className="absolute inset-0">
           <Image
@@ -30,7 +30,7 @@ export default function Home() {
                 and keep your kitchen organized effortlessly.
               </p>
             </section>
-            <span className='border-t border-white block my-4.5 max-sm:my-3 w-[62.5%]'></span>
+            <span className='border-t border-white block my-4.5 max-sm:my-3 w-auto'></span>
             <div className="flex justify-start max-sm:justify-center">
               <a
                 href="/inventory"
